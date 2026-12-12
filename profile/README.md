@@ -2,7 +2,7 @@
 
 **Small, high-leverage software — crafted to run fast, respect privacy, and stay out of your way.**
 
-[Website (`fulcrumstudios.dev`)](https://fulcrumstudios.dev) · [Bluesky (`@fulcrumstudios.dev`)](https://bsky.app/profile/fulcrumstudios.dev) · [Contact (`hello@fulcrumstudios.dev`)](mailto:hello@fulcrumstudios.dev)
+[Website (`fulcrumstudios.dev`)](https://fulcrumstudios.dev) · [X (`@Fulcrum_Dev`)](https://x.com/Fulcrum_Dev) · [Contact (`hello@fulcrumstudios.dev`)](mailto:hello@fulcrumstudios.dev)
 
 ---
 
